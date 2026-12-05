@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/tpnx/FFR_EnemyScaling/compare/v1.0.1...v1.0.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* use tpnx as the only author name ([#13](https://github.com/tpnx/FFR_EnemyScaling/issues/13)) ([d9275c3](https://github.com/tpnx/FFR_EnemyScaling/commit/d9275c3d37549ee9e13a8c540cdf3eca6002ff64))
+
 ## [1.0.1](https://github.com/tpnx/FFR_EnemyScaling/compare/v1.0.0...v1.0.1) (2026-12-05)
 
 
