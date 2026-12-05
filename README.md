@@ -1,5 +1,7 @@
 # FFR_EnemyScaling
 
+![FFR_EnemyScaling](https://raw.githubusercontent.com/sbstnmrwld/FFR_EnemyScaling/main/docs/banner.jpg)
+
 Enemy level scaling for **FINAL FANTASY RESONANCE**, as a [MogHub](https://github.com/jesus-seijas-sp/ffr-moghub) plugin.
 
 No area becomes trivial. Every enemy and boss below your party's level is raised to it, and its stats, EXP and Gil grow to match. Enemies already at or above your level stay as they are.
@@ -60,7 +62,8 @@ This mod was made by sbstnmrwld aka tpnx with the help of AI: [Claude Code](http
 
 - **AI-generated:** the Lua code, the analysis of the game's data (which fights to leave alone, which enemies count as bosses), the stat curves and the script that fits them, the menu translations in `lang/`, this README and the texts of the issues and pull requests, written by Claude based on sbstnmrwld's design and requests.
 - **Done by a human:** the feature design, decisions and testing in the game, all by sbstnmrwld.
-- **Not included:** AI-generated images, audio, voices or models. The mod only uses the game's own data and visuals.
+- **Images:** the banner at the top of this README and the header and title images of the mod page were created with Claude Code: a drawn emblem and text over a blurred game screenshot.
+- **Not included:** the mod files contain no AI-generated images, audio, voices or models. The mod only uses the game's own data and visuals.
 
 Commits made with AI help name Claude as co-author.
 
