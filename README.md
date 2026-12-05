@@ -35,7 +35,7 @@ Do not use it together with another mod that changes enemy levels (such as Dynam
 
 1. Install UE4SS and MogHub as their own instructions describe.
 2. Download `FFR_EnemyScaling-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/FFR_EnemyScaling/releases/latest) and extract it into
-   `FINAL FANTASY RESONANCE\FFRS\Binaries\Win64\ue4ss\Mods\`
+   your `FINAL FANTASY RESONANCE` game folder (the zip already contains the path `FFRS\Binaries\Win64\ue4ss\Mods\`). With Vortex, install the zip as a mod and deploy.
 3. Start the game. The plugin appears under **Mods** in the main menu.
 
 ## How it works
