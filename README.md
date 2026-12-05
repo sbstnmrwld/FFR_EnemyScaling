@@ -56,7 +56,7 @@ Inspired by [Dynamic Boss Level Scaling](https://www.nexusmods.com/finalfantasyr
 
 ## AI disclosure
 
-This mod was made by sbstnmrwld with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
+This mod was made by sbstnmrwld aka tpnx with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
 
 - **AI-generated:** the Lua code, the analysis of the game's data (which fights to leave alone, which enemies count as bosses), the stat curves and the script that fits them, the menu translations in `lang/`, this README and the texts of the issues and pull requests, written by Claude based on sbstnmrwld's design and requests.
 - **Done by a human:** the feature design, decisions and testing in the game, all by sbstnmrwld.
