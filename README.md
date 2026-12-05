@@ -2,6 +2,8 @@
 
 ![FFR_EnemyScaling](https://raw.githubusercontent.com/sbstnmrwld/FFR_EnemyScaling/main/docs/banner.jpg)
 
+**[Download on Nexus Mods](https://www.nexusmods.com/finalfantasyresonance/mods/383)** · [GitHub releases](https://github.com/sbstnmrwld/FFR_EnemyScaling/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
+
 Enemy level scaling for **FINAL FANTASY RESONANCE**, as a [MogHub](https://github.com/jesus-seijas-sp/ffr-moghub) plugin.
 
 No area becomes trivial. Every enemy and boss below your party's level is raised to it, and its stats, EXP and Gil grow to match. Enemies already at or above your level stay as they are.
@@ -35,10 +37,21 @@ Do not use it together with another mod that changes enemy levels (such as Dynam
 
 ## Installation
 
-1. Install UE4SS and MogHub as their own instructions describe.
-2. Download `FFR_EnemyScaling-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/FFR_EnemyScaling/releases/latest) and extract it into
-   your `FINAL FANTASY RESONANCE` game folder (the zip already contains the path `FFRS\Binaries\Win64\ue4ss\Mods\`). With Vortex, install the zip as a mod and deploy.
-3. Start the game. The plugin appears under **Mods** in the main menu.
+Install UE4SS and MogHub first, as their own instructions describe.
+
+### With Vortex
+
+1. Download the mod from [Nexus Mods](https://www.nexusmods.com/finalfantasyresonance/mods/383) or `FFR_EnemyScaling-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/FFR_EnemyScaling/releases/latest).
+2. Install it in Vortex and deploy.
+
+### Manual
+
+1. Download `FFR_EnemyScaling-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/FFR_EnemyScaling/releases/latest).
+2. Extract it into your `FINAL FANTASY RESONANCE` game folder (the zip already contains the path `FFRS\Binaries\Win64\ue4ss\Mods\`).
+
+Start the game. The plugin appears under **Mods** in the main menu.
+
+To uninstall, remove the mod in Vortex or delete the folder. Nothing is written into your save.
 
 ## How it works
 
